@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Project, PROJECT_STATUS_LABELS } from './types'
 import { loadProjects, saveProjects } from './storage'
-import { sampleProject } from './sampleData'
+import { sampleProjects } from './sampleData'
 import { ProjectView } from './components/ProjectView'
 import { ProjectForm } from './components/ProjectForm'
 
@@ -14,7 +14,7 @@ export default function App() {
   useEffect(() => {
     const loaded = loadProjects()
     if (loaded.length === 0) {
-      const seeded = [sampleProject()]
+      const seeded = sampleProjects()
       setProjects(seeded)
       saveProjects(seeded)
     } else {
@@ -45,7 +45,7 @@ export default function App() {
   }
 
   function restoreSample() {
-    const next = [sampleProject(), ...projects]
+    const next = [...sampleProjects(), ...projects]
     persist(next)
   }
 
@@ -54,15 +54,14 @@ export default function App() {
   return (
     <div className="app">
       <aside className="sidebar">
-        <div className="brand">
-          <span className="brand-name">MovieOrg</span>
-        </div>
+        <div className="brand">MovieOrg</div>
         <button className="btn primary full" onClick={() => setShowForm(true)}>
           + Nuevo proyecto
         </button>
+        <div className="side-label">Proyectos</div>
         <div className="project-list">
           {projects.length === 0 ? (
-            <p className="muted small pad">Sin proyectos.</p>
+            <p className="side-empty">Sin proyectos.</p>
           ) : (
             projects.map((p) => (
               <button
@@ -71,14 +70,15 @@ export default function App() {
                 onClick={() => setSelectedId(p.id)}
               >
                 <span className="pi-title">{p.title}</span>
-                <span className="pi-status">{PROJECT_STATUS_LABELS[p.status]}</span>
+                <span className="pi-status">
+                  {selectedId === p.id ? 'Activo · ' : ''}
+                  {PROJECT_STATUS_LABELS[p.status]}
+                </span>
               </button>
             ))
           )}
         </div>
-        <div className="sidebar-foot">
-          <span className="muted tiny">Prototipo · datos en tu navegador</span>
-        </div>
+        <div className="sidebar-foot">Prototipo · datos en tu navegador</div>
       </aside>
 
       <main className="content">

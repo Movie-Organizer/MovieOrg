@@ -19,12 +19,10 @@ export function ProjectView({ project, onChange }: { project: Project; onChange:
 
   return (
     <div className="project-view">
-      <div className="project-header">
-        <div>
-          <h1>{project.title}</h1>
-          {project.logline && <p className="logline">{project.logline}</p>}
-        </div>
-      </div>
+      <header className="project-header">
+        <h1>{project.title}</h1>
+        {project.logline && <p className="logline">{project.logline}</p>}
+      </header>
 
       <nav className="tabs">
         {TABS.map((t) => (

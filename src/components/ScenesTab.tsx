@@ -5,6 +5,15 @@ import { Modal } from './Modal'
 
 const EMPTY = { title: '', location: '', description: '', status: 'unwritten' as SceneStatus }
 
+function PinIcon() {
+  return (
+    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
+      <path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z" />
+      <circle cx="12" cy="10" r="2.5" />
+    </svg>
+  )
+}
+
 export function ScenesTab({ project, onChange }: { project: Project; onChange: (p: Project) => void }) {
   const [showForm, setShowForm] = useState(false)
   const [form, setForm] = useState(EMPTY)
@@ -48,17 +57,22 @@ export function ScenesTab({ project, onChange }: { project: Project; onChange: (
       {project.scenes.length === 0 ? (
         <p className="empty">Aún no hay escenas. Añade la primera para empezar a desglosar tu guion.</p>
       ) : (
-        <ul className="card-list">
+        <ul className="scene-list">
           {project.scenes
             .slice()
             .sort((a, b) => a.number - b.number)
             .map((s) => (
-              <li key={s.id} className="card scene-card">
-                <div className="scene-num">{s.number}</div>
-                <div className="scene-main">
+              <li key={s.id} className="scene-card">
+                <div className={`scene-num ${s.status}`}>{s.number}</div>
+                <div className="scene-body">
                   <div className="scene-title-row">
-                    <strong>{s.title}</strong>
-                    <select value={s.status} onChange={(e) => setStatus(s.id, e.target.value as SceneStatus)}>
+                    <h4 className="scene-title">{s.title}</h4>
+                    <select
+                      className="select"
+                      aria-label="Estado de la escena"
+                      value={s.status}
+                      onChange={(e) => setStatus(s.id, e.target.value as SceneStatus)}
+                    >
                       {Object.entries(SCENE_STATUS_LABELS).map(([k, v]) => (
                         <option key={k} value={k}>
                           {v}
@@ -66,10 +80,14 @@ export function ScenesTab({ project, onChange }: { project: Project; onChange: (
                       ))}
                     </select>
                   </div>
-                  {s.location && <span className="tag location">📍 {s.location}</span>}
-                  {s.description && <p className="muted">{s.description}</p>}
+                  {s.location && (
+                    <span className="loc-tag">
+                      <PinIcon /> {s.location}
+                    </span>
+                  )}
+                  {s.description && <p className="scene-desc">{s.description}</p>}
                 </div>
-                <button className="icon-btn danger" aria-label="Eliminar escena" onClick={() => removeScene(s.id)}>
+                <button className="icon-btn danger scene-remove" aria-label="Eliminar escena" onClick={() => removeScene(s.id)}>
                   ×
                 </button>
               </li>
