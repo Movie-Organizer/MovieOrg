@@ -75,16 +75,83 @@ cómo comunicarnos de forma privada y responsable.
 
 ## 🗺️ Hoja de ruta
 
-La hoja de ruta se definirá de forma colaborativa. Algunas áreas iniciales a
-explorar:
+Esta hoja de ruta es **viva y colaborativa**: se construye en comunidad y puede
+cambiar. Cada apartado agrupa objetivos concretos; los elementos marcados con
+`[ ]` aún no se han empezado. Participa en los *issues* etiquetados como
+`roadmap`.
 
-- [ ] Definición del alcance y del stack tecnológico.
-- [ ] Diseño de la estructura de datos de proyectos audiovisuales.
-- [ ] Prototipo de la interfaz de organización de proyectos.
-- [ ] Módulo de gestión de equipo y rodaje.
-- [ ] Documentación de usuario y desarrollador.
+### 🧭 Fase 0 — Fundamentos
+- [x] Definición de la visión y los valores del proyecto.
+- [x] Licencia MIT y documentación base (README, CONTRIBUTING, código de conducta, seguridad).
+- [ ] **Definición del alcance**: ¿qué problemas reales resolvemos primero?
+- [ ] **Elección del stack tecnológico** (web, escritorio, móvil o híbrido).
+- [ ] **Arquitectura inicial** y repositorio de decisiones (`docs/adr/`).
 
-Síguenos en los *issues* etiquetados como `roadmap` para participar.
+### 🗂️ Organización de proyectos
+- [ ] Modelo de datos para proyectos audiovisuales (guion, escenas, actos).
+- [ ] Gestión de **localizaciones** y permisos de rodaje.
+- [ ] Catálogo de **elementos de producción** (vestuario, props, equipo técnico).
+- [ ] Versionado de guiones y comparación de revisiones.
+- [ ] Etiquetas, búsqueda y filtros para encontrar todo rápido.
+
+### 👥 Equipo y colaboración
+- [ ] Perfiles de **reparto y crew** con roles y disponibilidad.
+- [ ] Asignación de tareas y responsables por escena.
+- [ ] Comentarios y revisión colaborativa dentro del proyecto.
+- [ ] Roles y permisos (propietario, editor, colaborador, lectura).
+
+### 📅 Planificación de rodaje
+- [ ] **Calendario de producción** y plan de trabajo por jornada.
+- [ ] Desglose de escenas (*script breakdown*) y hojas de cámara.
+- [ ] Disponibilidad de locales, actores y equipo.
+- [ ] Presupuesto por apartado y control de gastos.
+- [ ] Exportación a PDF/CSV para uso en set.
+
+### 📊 Seguimiento y producción
+- [ ] Estados de avance por escena, tarea o entregable.
+- [ ] Hitos (*milestones*) y líneas de tiempo.
+- [ ] Tablero tipo *kanban* para producción.
+- [ ] Registro de tomas y continuidad.
+
+### 🔌 Integraciones
+- [ ] Sincronización con calendarios (Google Calendar, Apple, Outlook).
+- [ ] Almacenamiento en la nube (Drive, Dropbox, S3) para assets.
+- [ ] Importación/exportación de guiones (PDF, Final Draft, Fountain).
+- [ ] API pública y webhooks para extender MovieOrg.
+
+### 🎨 Diseño (UX/UI)
+- [ ] Sistema de diseño y componentes accesibles.
+- [ ] Prototipos de las pantallas principales.
+- [ ] Modo oscuro y tema coherente con el branding.
+- [ ] Experiencia móvil y de escritorio.
+
+### 🌍 Internacionalización y accesibilidad
+- [ ] Soporte multiidioma (i18n) desde el inicio.
+- [ ] Cumplimiento de accesibilidad (WCAG 2.1).
+- [ ] Documentación traducida a varios idiomas.
+
+### 🧪 Calidad y pruebas
+- [ ] Configuración de CI (lint, tests, build).
+- [ ] Pruebas automatizadas (unitarias, integración, e2e).
+- [ ] Cobertura de código y calidad continua.
+- [ ] Entorno de *staging* para pruebas previas a release.
+
+### 🚀 Despliegue y distribución
+- [ ] Estrategia de versionado semántico y *releases*.
+- [ ] Empaquetado (web, app de escritorio, móvil según stack).
+- [ ] Documentación de instalación y despliegue.
+
+### 📚 Documentación
+- [ ] Guía de inicio rápido para usuarios.
+- [ ] Documentación técnica para desarrolladores.
+- [ ] Tutoriales y ejemplos de flujos de rodaje.
+
+### 🤝 Comunidad y gobernanza
+- [ ] Proceso de gobernanza y mantenedores.
+- [ ] Programa de *good first issues* para nuevos contribuyentes.
+- [ ] Código de conducta y modelo de soporte comunitario.
+
+> ¿Falta algo? Abre un *issue* con la etiqueta `roadmap` y lo sumamos.
 
 ---
 
