@@ -8,10 +8,10 @@ import { TrackingTab } from './TrackingTab'
 type TabKey = 'scenes' | 'crew' | 'schedule' | 'tracking'
 
 const TABS: { key: TabKey; label: string }[] = [
-  { key: 'scenes', label: '📝 Guion' },
-  { key: 'crew', label: '👥 Equipo' },
-  { key: 'schedule', label: '📅 Rodaje' },
-  { key: 'tracking', label: '📊 Seguimiento' },
+  { key: 'scenes', label: 'Guion' },
+  { key: 'crew', label: 'Equipo' },
+  { key: 'schedule', label: 'Rodaje' },
+  { key: 'tracking', label: 'Seguimiento' },
 ]
 
 export function ProjectView({ project, onChange }: { project: Project; onChange: (p: Project) => void }) {

@@ -17,7 +17,7 @@ export function TrackingTab({ project, onChange }: { project: Project; onChange:
   return (
     <section className="tab-panel">
       <div className="panel-head">
-        <h2>📊 Seguimiento y producción</h2>
+        <h2>Seguimiento y producción</h2>
       </div>
 
       <div className="status-row">

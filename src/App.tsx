@@ -55,7 +55,6 @@ export default function App() {
     <div className="app">
       <aside className="sidebar">
         <div className="brand">
-          <span className="brand-mark">🎬</span>
           <span className="brand-name">MovieOrg</span>
         </div>
         <button className="btn primary full" onClick={() => setShowForm(true)}>
@@ -121,7 +120,7 @@ export default function App() {
                             removeProject(p.id)
                           }}
                         >
-                          🗑
+                          ×
                         </button>
                       </div>
                       {p.logline && <p className="muted small">{p.logline}</p>}

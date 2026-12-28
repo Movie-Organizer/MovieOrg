@@ -41,7 +41,7 @@ export function ScenesTab({ project, onChange }: { project: Project; onChange: (
   return (
     <section className="tab-panel">
       <div className="panel-head">
-        <h2>📝 Guion / Escenas</h2>
+        <h2>Guion / Escenas</h2>
         <button className="btn primary" onClick={() => setShowForm(true)}>+ Añadir escena</button>
       </div>
 
@@ -70,7 +70,7 @@ export function ScenesTab({ project, onChange }: { project: Project; onChange: (
                   {s.description && <p className="muted">{s.description}</p>}
                 </div>
                 <button className="icon-btn danger" aria-label="Eliminar escena" onClick={() => removeScene(s.id)}>
-                  🗑
+                  ×
                 </button>
               </li>
             ))}

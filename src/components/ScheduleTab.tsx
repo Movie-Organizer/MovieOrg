@@ -38,7 +38,7 @@ export function ScheduleTab({ project, onChange }: { project: Project; onChange:
   return (
     <section className="tab-panel">
       <div className="panel-head">
-        <h2>📅 Planificación de rodaje</h2>
+        <h2>Planificación de rodaje</h2>
         <button className="btn primary" onClick={() => setShowForm(true)} disabled={project.scenes.length === 0}>
           + Añadir jornada
         </button>
@@ -55,7 +55,7 @@ export function ScheduleTab({ project, onChange }: { project: Project; onChange:
               <div className="day-date">
                 <strong>{d.date}</strong>
                 <button className="icon-btn danger" aria-label="Eliminar jornada" onClick={() => removeDay(d.id)}>
-                  🗑
+                  ×
                 </button>
               </div>
               <div className="day-scenes">

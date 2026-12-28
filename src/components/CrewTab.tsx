@@ -29,7 +29,7 @@ export function CrewTab({ project, onChange }: { project: Project; onChange: (p:
   return (
     <section className="tab-panel">
       <div className="panel-head">
-        <h2>👥 Equipo y colaboración</h2>
+        <h2>Equipo y colaboración</h2>
         <button className="btn primary" onClick={() => setShowForm(true)}>
           + Añadir miembro
         </button>
@@ -48,7 +48,7 @@ export function CrewTab({ project, onChange }: { project: Project; onChange: (p:
                 {m.availability && <span className="muted small">{m.availability}</span>}
               </div>
               <button className="icon-btn danger" aria-label="Eliminar miembro" onClick={() => removeMember(m.id)}>
-                🗑
+                ×
               </button>
             </li>
           ))}
