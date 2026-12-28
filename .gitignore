@@ -73,3 +73,6 @@ media/
 # ---------- Otros ----------
 .cache/
 .tmp/
+
+# Salida de empaquetado de escritorio (Electron)
+release/
