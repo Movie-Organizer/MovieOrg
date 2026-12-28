@@ -37,15 +37,40 @@ abiertamente en los *issues* del repositorio.
 
 ## 🚀 Primeros pasos
 
-La aplicación todavía no está lista para ejecutarse. Mientras tanto, puedes:
+### Prototipo web (funcional)
+
+Ya contamos con un **prototipo web** en esta misma rama. Está construido con
+**Vite + React + TypeScript** y persiste los datos en el navegador
+(`localStorage`), así que funciona de extremo a extremo sin servidor.
+
+Para ejecutarlo en local:
+
+```bash
+npm install      # instala dependencias
+npm run dev      # servidor de desarrollo en http://localhost:5173
+npm run build    # build de producción en dist/
+npm run preview  # sirve el build
+```
+
+El prototipo incluye los siguientes apartados del roadmap:
+
+- 🗂️ **Proyectos** — crear, editar y eliminar producciones.
+- 📝 **Guion / Escenas** — desglose de escenas con estado (sin escribir, borrador, final).
+- 👥 **Equipo** — reparto y crew con rol y disponibilidad.
+- 📅 **Planificación de rodaje** — jornadas con escenas asignadas y notas.
+- 📊 **Seguimiento** — estado del proyecto, stats y progreso del guion.
+
+> Nota: es un prototipo de interfaz. Aún no tiene backend, autenticación ni
+> sincronización en la nube (ver hoja de ruta).
+
+### Más allá del prototipo
+
+Mientras tanto, también puedes:
 
 1. **Leer la documentación** de la comunidad (ver abajo).
 2. **Abrir un issue** para proponer ideas, reportar problemas o sugerir
    funcionalidades.
 3. **Unirte a la conversación** sobre el diseño y el alcance del proyecto.
-
-Cuando arranque el desarrollo, esta sección incluirá instrucciones de
-instalación, requisitos y cómo levantar el entorno de desarrollo local.
 
 ---
 
